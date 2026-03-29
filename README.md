@@ -8,7 +8,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saksham-agarwal-1308)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saksham.agrwl@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=saksham-agarwal&style=for-the-badge&color=2563EB)](https://github.com/saksham-agarwal)
 
 </div>
 
