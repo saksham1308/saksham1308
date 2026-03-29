@@ -107,9 +107,7 @@ saksham = {
 
 <div align="center">
 
-[![Blinkit BI Analysis](https://github-readme-stats.vercel.app/api/pin/?username=saksham-agarwal&repo=blinkit-bi-analysis&theme=tokyonight&hide_border=true)](https://github.com/saksham-agarwal/blinkit-bi-analysis)
-[![API Performance Analytics](https://github-readme-stats.vercel.app/api/pin/?username=saksham-agarwal&repo=api-performance-analytics&theme=tokyonight&hide_border=true)](https://github.com/saksham-agarwal/api-performance-analytics)
-
+[![Blinkit BI Analysis](https://github-readme-stats.vercel.app/api/pin/?username=saksham-agarwal&repo=blinkit-bi-analysis&theme=tokyonight&hide_border=true)](https://github.com/saksham1308/blinkit-bi-analysis)
 </div>
 
 ### 📦 Project Details
